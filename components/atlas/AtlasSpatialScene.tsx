@@ -74,8 +74,8 @@ function AtlasNode({
             VM's software-rendered (SwiftShader) WebGL context. */}
         <meshLambertMaterial
           ref={materialRef}
-          color={active ? "#d8ff4f" : "#232e3a"}
-          emissive="#d8ff4f"
+          color={active ? "#c9ff39" : "#26282d"}
+          emissive="#c9ff39"
           emissiveIntensity={active ? 0.9 : 0.15}
         />
       </mesh>
@@ -96,7 +96,7 @@ function AtlasEdges({ points }: { points: [THREE.Vector3, THREE.Vector3][] }) {
 
   return (
     <lineSegments geometry={geometry}>
-      <lineBasicMaterial color="#4a5563" transparent opacity={0.6} />
+      <lineBasicMaterial color="#4b4e55" transparent opacity={0.6} />
     </lineSegments>
   );
 }

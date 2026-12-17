@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-control-black: #06090d;
-  --color-control-raised: #0d1218;
-  --color-blueprint-navy: #111d2a;
+  --color-control-black: #0b0b0c;
+  --color-control-raised: #141416;
+  --color-blueprint-navy: #093e78;
   --color-cloud-linen: #eeefe8;
   --color-cloud-white: #f8f8f3;
-  --color-systems-ink: #111820;
-  --color-signal-lime: #d8ff4f;
-  --color-packet-blue: #748cff;
+  --color-systems-ink: #0b0b0c;
+  --color-signal-lime: #c9ff39;
+  --color-packet-blue: #5b9be6;
   --color-signal-coral: #ff6847;
-  --color-telemetry-steel: #8996a3;
+  --color-telemetry-steel: #8c919a;
 
   --font-display: "Syne Variable", ui-sans-serif, system-ui, sans-serif;
   --font-body: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
@@ -47,10 +47,10 @@
     var(--color-telemetry-steel)
   );
   --line: color-mix(in srgb, var(--color-systems-ink) 17%, transparent);
-  --accent: #456000;
-  --accent-secondary: #3456df;
+  --accent: #3d5c00;
+  --accent-secondary: #093e78;
   --signal-warm: #c83d22;
-  --focus-ring: #3456df;
+  --focus-ring: #093e78;
   color-scheme: light;
 }
 
@@ -262,7 +262,7 @@ body::before {
 
   body,
   [data-field] {
-    color: #111820 !important;
+    color: #0b0b0c !important;
     background: #fff !important;
   }
 

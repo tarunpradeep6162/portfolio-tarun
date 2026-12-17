@@ -6,16 +6,16 @@ import * as THREE from "three";
 import type { CompanionState } from "@/lib/companion/state";
 
 const PALETTE = {
-  graphite: "#131b24",
-  graphiteDark: "#0a0f14",
+  graphite: "#15181d",
+  graphiteDark: "#0f1012",
   // Lighter than "graphite" specifically to break the v5.0 black-on-black
   // silhouette problem: a mid-tone chest/head panel insert that still reads
   // as dark chassis, but separates from the near-black background.
-  panel: "#232e3a",
-  metal: "#4a5563",
-  steel: "#6b7684",
-  lime: "#d8ff4f",
-  blue: "#748cff",
+  panel: "#26282d",
+  metal: "#4b4e55",
+  steel: "#6c7079",
+  lime: "#c9ff39",
+  blue: "#5b9be6",
   coral: "#ff6847",
 };
 
